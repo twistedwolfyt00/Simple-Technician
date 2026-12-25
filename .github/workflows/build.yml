@@ -38,7 +38,7 @@ jobs:
       - name: Upload artifact
         uses: actions/upload-artifact@v4
         with:
-          name: Simple-Technician-mcpack
+          name: Simple-Technician.mcpack
           path: Simple-Technician.mcpack
 
       - name: Publish Release
