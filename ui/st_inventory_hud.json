@@ -1,0 +1,17 @@
+{
+  "ui_defs": [
+    "ui/st_common.json",
+    "ui/ui_common.json",
+    "ui/st_inventory_hud.json",
+    "ui/start_screen.json",
+    "ui/settings_screen.json",
+    "ui/play_screen.json",
+    "ui/pause_screen.json",
+    "ui/hud_screen.json",
+    "ui/chest_screen.json",
+    "ui/inventory_screen.json",
+    "ui/trade_screen.json",
+    "ui/crafting_screen.json",
+    "ui/furnace_screen.json"
+  ]
+}
