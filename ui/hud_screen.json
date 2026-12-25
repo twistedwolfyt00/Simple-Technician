@@ -1,10 +1,10 @@
 {
   "namespace": "hud",
   "f1_toggle_button@common_toggles.light_image_toggle": {
-    "size": [20, 20],
+    "size": ["20px", "20px"],
     "anchor_from": "top_left",
     "anchor_to": "top_left",
-    "offset": [4, 4],
+    "offset": ["4px", "4px"],
     "$toggle_name": "st_f1_hide_hud",
     "$toggle_state_binding_name": "#st_f1_hide_hud",
     "$button_content": "hud.f1_icon_label",
@@ -17,10 +17,10 @@
     "shadow": true
   },
   "modules_menu_button@common_toggles.light_image_toggle": {
-    "size":,
+    "size": ["20px", "20px"],
     "anchor_from": "top_left",
     "anchor_to": "top_left",
-    "offset":,
+    "offset": ["28px", "4px"],
     "$toggle_name": "st_modules_panel_open",
     "$toggle_state_binding_name": "#st_modules_panel_open",
     "$button_content": "hud.modules_button_label",
@@ -35,10 +35,10 @@
   "st_floating_modules_panel": {
     "type": "image",
     "texture": "textures/ui/dark_containers/dialog_background_opaque",
-    "size":,
+    "size": ["140px", "130px"],
     "anchor_from": "top_left",
     "anchor_to": "top_left",
-    "offset":,
+    "offset": ["4px", "28px"],
     "layer": 20,
     "bindings": [
       {
@@ -98,7 +98,7 @@
     ]
   },
   "st_module_row@common_toggles.light_text_toggle": {
-    "size": ["100%", 20],
+    "size": ["100%", "20px"],
     "$toggle_name": "$mod_name",
     "$toggle_state_binding_name": "#toggle_state",
     "$button_text": "$mod_label",
@@ -107,12 +107,12 @@
   "st_rgb_xp_bar": {
     "type": "image",
     "texture": "textures/ui/xp_bar_rgb",
-    "uv_size":,
+    "uv_size": ["182px", "5px"],
     "uv": "@hud.st_rgb_xp_anim",
-    "size":,
+    "size": ["182px", "5px"],
     "anchor_from": "bottom_middle",
     "anchor_to": "bottom_middle",
-    "offset": [0, -24],
+    "offset": ["0px", "-24px"],
     "layer": 2,
     "bindings": [
       {
@@ -125,7 +125,7 @@
   },
   "st_rgb_xp_anim": {
     "anim_type": "flip_book",
-    "initial_uv":,
+    "initial_uv": ["0px", "0px"],
     "frame_count": 16,
     "frame_step": 5,
     "fps": 12.0,
@@ -138,10 +138,10 @@
   "st_durability_hud": {
     "type": "stack_panel",
     "orientation": "vertical",
-    "size":,
+    "size": ["60px", "80px"],
     "anchor_from": "bottom_right",
     "anchor_to": "bottom_right",
-    "offset": [-6, -42],
+    "offset": ["-6px", "-42px"],
     "controls": [
       {
         "main_hand@hud.st_durability_slot": {
@@ -179,11 +179,11 @@
   "st_durability_slot": {
     "type": "stack_panel",
     "orientation": "horizontal",
-    "size": ["100%", 16],
+    "size": ["100%", "16px"],
     "controls": [
       {
         "item_icon@hud.hotbar_item_renderer": {
-          "size":,
+          "size": ["16px", "16px"],
           "collection_name": "$item_collection",
           "collection_index": "$slot_index"
         }
@@ -208,11 +208,11 @@
   },
   "st_inventory_hud": {
     "type": "grid",
-    "size":,
+    "size": ["162px", "54px"],
     "anchor_from": "bottom_right",
     "anchor_to": "bottom_right",
-    "offset": [-6, -130],
-    "grid_dimensions":,
+    "offset": ["-6px", "-130px"],
+    "grid_dimensions": [9, 3],
     "collection_name": "inventory_items",
     "grid_item_template": "hud.st_inv_hud_slot",
     "bindings": [
@@ -226,19 +226,19 @@
   },
   "st_inv_hud_slot": {
     "type": "panel",
-    "size":,
+    "size": ["18px", "18px"],
     "controls": [
       {
         "bg": {
           "type": "image",
           "texture": "textures/ui/dark_containers/cell_image",
-          "size":,
+          "size": ["18px", "18px"],
           "alpha": 0.65
         }
       },
       {
         "item@hud.hotbar_item_renderer": {
-          "size": [16, 16]
+          "size": ["16px", "16px"]
         }
       }
     ]
@@ -246,16 +246,16 @@
   "st_boss_bar_override@hud.boss_health_panel": {
     "anchor_from": "top_middle",
     "anchor_to": "top_middle",
-    "offset":,
+    "offset": ["0px", "4px"],
     "layer": 10
   },
   "st_f3_debug_panel": {
     "type": "stack_panel",
     "orientation": "vertical",
-    "size":,
+    "size": ["160px", "48px"],
     "anchor_from": "top_left",
     "anchor_to": "top_left",
-    "offset":,
+    "offset": ["4px", "28px"],
     "layer": 15,
     "bindings": [
       {
@@ -303,10 +303,10 @@
   "st_chunk_viewer": {
     "type": "image",
     "texture": "textures/ui/chunk_grid_slime",
-    "size":,
+    "size": ["64px", "64px"],
     "anchor_from": "top_right",
     "anchor_to": "top_right",
-    "offset": [-6, 6],
+    "offset": ["-6px", "6px"],
     "layer": 12,
     "bindings": [
       {
@@ -321,7 +321,7 @@
   "st_custom_crosshair": {
     "type": "image",
     "texture": "textures/ui/crosshair_rgb",
-    "size":,
+    "size": ["16px", "16px"],
     "anchor_from": "center",
     "anchor_to": "center",
     "layer": 5,
