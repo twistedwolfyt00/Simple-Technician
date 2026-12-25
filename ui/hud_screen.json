@@ -1,48 +1,121 @@
 {
   "namespace": "hud",
-  "f1_toggle_button@common_toggles.light_text_toggle": {
-    "size": ["22px", "20px"],
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": ["4px", "4px"],
+  "st_top_icon_toggle@common_toggles.light_image_toggle": {
+    "size": ["20px", "20px"],
+    "$toggle_binding_type": "none",
+    "$toggle_default_state": false,
+    "$unchecked_control": "hud.st_dark_btn_off",
+    "$checked_control": "hud.st_dark_btn_on",
+    "$unchecked_hover_control": "hud.st_dark_btn_on",
+    "$checked_hover_control": "hud.st_dark_btn_on"
+  },
+  "st_dark_btn_off": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.65,
+    "size": ["20px", "20px"],
+    "controls": [
+      {
+        "icon": {
+          "type": "image",
+          "texture": "$btn_icon_texture",
+          "size": ["14px", "14px"]
+        }
+      }
+    ]
+  },
+  "st_dark_btn_on": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.95,
+    "size": ["20px", "20px"],
+    "controls": [
+      {
+        "icon": {
+          "type": "image",
+          "texture": "$btn_icon_texture",
+          "color": [0.3, 1.0, 0.5],
+          "size": ["14px", "14px"]
+        }
+      }
+    ]
+  },
+  "f1_toggle_button@hud.st_top_icon_toggle": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": ["-55px", "2px"],
     "layer": 50,
     "$toggle_name": "st_f1_hide",
-    "$toggle_state_binding_name": "#toggle_state",
-    "$button_text": "hud.st.f1_icon",
-    "$toggle_default_state": false
+    "$toggle_view_binding_name": "st_f1_view",
+    "$btn_icon_texture": "textures/ui/icon_preview"
   },
-  "modules_menu_button@common_toggles.light_text_toggle": {
-    "size": ["54px", "20px"],
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": ["28px", "4px"],
+  "modules_menu_button@hud.st_top_icon_toggle": {
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": ["55px", "2px"],
     "layer": 50,
     "$toggle_name": "st_modules_open",
-    "$toggle_state_binding_name": "#toggle_state",
-    "$button_text": "hud.st.modules_btn",
-    "$toggle_default_state": false
+    "$toggle_view_binding_name": "st_modules_view",
+    "$btn_icon_texture": "textures/ui/settings_glyph_color_2x"
   },
-  "st_module_row@common_toggles.light_text_toggle": {
+  "st_mod_toggle_row@common_toggles.light_image_toggle": {
     "size": ["100%", "20px"],
-    "$button_text|default": "",
-    "$toggle_name|default": "st_default_toggle",
-    "$toggle_state_binding_name": "#toggle_state",
-    "$toggle_default_state": false
+    "$toggle_binding_type": "none",
+    "$toggle_default_state": false,
+    "$unchecked_control": "hud.st_row_bg_off",
+    "$checked_control": "hud.st_row_bg_on",
+    "$unchecked_hover_control": "hud.st_row_bg_on",
+    "$checked_hover_control": "hud.st_row_bg_on"
+  },
+  "st_row_bg_off": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.55,
+    "size": ["100%", "20px"],
+    "controls": [
+      {
+        "lbl": {
+          "type": "label",
+          "text": "$mod_text",
+          "color": [0.85, 0.85, 0.85],
+          "font_scale_factor": 0.85,
+          "shadow": true
+        }
+      }
+    ]
+  },
+  "st_row_bg_on": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.9,
+    "size": ["100%", "20px"],
+    "controls": [
+      {
+        "lbl": {
+          "type": "label",
+          "text": "$mod_text",
+          "color": [0.3, 1.0, 0.5],
+          "font_scale_factor": 0.85,
+          "shadow": true
+        }
+      }
+    ]
   },
   "st_floating_modules_panel": {
     "type": "image",
-    "texture": "textures/ui/dark_containers/dialog_background_opaque",
-    "size": ["136px", "128px"],
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": ["4px", "26px"],
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.88,
+    "size": ["144px", "132px"],
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
+    "offset": ["0px", "26px"],
     "layer": 45,
     "visible": false,
     "absorbs_input": false,
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "modules_btn",
+        "source_control_name": "st_modules_view",
         "source_property_name": "#toggle_state",
         "target_property_name": "#visible"
       }
@@ -55,39 +128,45 @@
           "size": ["100% - 8px", "100% - 8px"],
           "controls": [
             {
-              "toggle_fullbright@hud.st_module_row": {
+              "btn_fb@hud.st_mod_toggle_row": {
                 "$toggle_name": "st_mod_fullbright",
-                "$button_text": "hud.st.mod.fullbright"
+                "$toggle_view_binding_name": "view_fullbright",
+                "$mod_text": "Visión Nocturna"
               }
             },
             {
-              "toggle_crosshair@hud.st_module_row": {
+              "btn_ch@hud.st_mod_toggle_row": {
                 "$toggle_name": "st_mod_crosshair",
-                "$button_text": "hud.st.mod.crosshair"
+                "$toggle_view_binding_name": "view_crosshair",
+                "$mod_text": "Puntero RGB"
               }
             },
             {
-              "toggle_rgb_xp@hud.st_module_row": {
+              "btn_xp@hud.st_mod_toggle_row": {
                 "$toggle_name": "st_mod_rgb_xp",
-                "$button_text": "hud.st.mod.rgb_xp"
+                "$toggle_view_binding_name": "view_rgb_xp",
+                "$mod_text": "Barra XP RGB"
               }
             },
             {
-              "toggle_chunks@hud.st_module_row": {
+              "btn_ck@hud.st_mod_toggle_row": {
                 "$toggle_name": "st_mod_chunks",
-                "$button_text": "hud.st.mod.chunks"
+                "$toggle_view_binding_name": "view_chunks",
+                "$mod_text": "Visor Chunks"
               }
             },
             {
-              "toggle_inv_hud@hud.st_module_row": {
+              "btn_iv@hud.st_mod_toggle_row": {
                 "$toggle_name": "st_mod_inv_hud",
-                "$button_text": "hud.st.mod.inv_hud"
+                "$toggle_view_binding_name": "view_inv_hud",
+                "$mod_text": "Inventory HUD"
               }
             },
             {
-              "toggle_f3@hud.st_module_row": {
+              "btn_f3@hud.st_mod_toggle_row": {
                 "$toggle_name": "st_mod_f3",
-                "$button_text": "hud.st.mod.f3"
+                "$toggle_view_binding_name": "view_f3",
+                "$mod_text": "Pantalla F3"
               }
             }
           ]
@@ -110,7 +189,7 @@
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "toggle_rgb_xp",
+        "source_control_name": "view_rgb_xp",
         "source_property_name": "#toggle_state",
         "target_property_name": "#visible"
       }
@@ -123,6 +202,76 @@
     "frame_step": 5,
     "fps": 12.0,
     "reversible": false
+  },
+  "st_f3_debug_panel": {
+    "type": "image",
+    "texture": "textures/ui/hud_tip_text_background",
+    "alpha": 0.72,
+    "size": ["168px", "56px"],
+    "anchor_from": "top_left",
+    "anchor_to": "top_left",
+    "offset": ["4px", "26px"],
+    "layer": 15,
+    "visible": false,
+    "absorbs_input": false,
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "view_f3",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "f3_stack": {
+          "type": "stack_panel",
+          "orientation": "vertical",
+          "size": ["100% - 8px", "100% - 6px"],
+          "controls": [
+            {
+              "f3_title": {
+                "type": "label",
+                "text": "§bSimple Technician §7(1.26.71.1)",
+                "font_scale_factor": 0.85,
+                "shadow": true
+              }
+            },
+            {
+              "player_pos": {
+                "type": "label",
+                "text": "#player_position_text",
+                "font_scale_factor": 0.85,
+                "shadow": true,
+                "bindings": [
+                  {
+                    "binding_type": "global",
+                    "binding_name": "#player_position_text",
+                    "binding_name_override": "#player_position_text"
+                  }
+                ]
+              }
+            },
+            {
+              "nether_ref": {
+                "type": "label",
+                "text": "§cNether: §fX/8 , Z/8",
+                "font_scale_factor": 0.85,
+                "shadow": true
+              }
+            },
+            {
+              "chunk_ref": {
+                "type": "label",
+                "text": "§aChunk: §f16x16 §7| §eSubchunk: §fY/16",
+                "font_scale_factor": 0.85,
+                "shadow": true
+              }
+            }
+          ]
+        }
+      }
+    ]
   },
   "st_durability_hud": {
     "type": "stack_panel",
@@ -164,7 +313,6 @@
       }
     ]
   },
-
   "st_durability_slot": {
     "type": "stack_panel",
     "orientation": "horizontal",
@@ -208,10 +356,11 @@
     "collection_name": "inventory_items",
     "grid_item_template": "hud.st_inv_hud_slot",
     "visible": false,
+    "absorbs_input": false,
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "toggle_inv_hud",
+        "source_control_name": "view_inv_hud",
         "source_property_name": "#toggle_state",
         "target_property_name": "#visible"
       }
@@ -224,7 +373,7 @@
       {
         "bg": {
           "type": "image",
-          "texture": "textures/ui/dark_containers/cell_image",
+          "texture": "textures/ui/hud_tip_text_background",
           "size": ["18px", "18px"],
           "alpha": 0.65
         }
@@ -232,66 +381,6 @@
       {
         "item@hud.hotbar_item_renderer": {
           "size": ["16px", "16px"]
-        }
-      }
-    ]
-  },
-  "st_f3_debug_panel": {
-    "type": "stack_panel",
-    "orientation": "vertical",
-    "size": ["180px", "52px"],
-    "anchor_from": "top_left",
-    "anchor_to": "top_left",
-    "offset": ["4px", "28px"],
-    "layer": 15,
-    "visible": false,
-    "absorbs_input": false,
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "toggle_f3",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible"
-      }
-    ],
-    "controls": [
-      {
-        "player_pos": {
-          "type": "label",
-          "text": "#player_position_text",
-          "shadow": true,
-          "font_scale_factor": 0.9,
-          "bindings": [
-            {
-              "binding_type": "global",
-              "binding_name": "#player_position_text",
-              "binding_name_override": "#player_position_text"
-            }
-          ]
-        }
-      },
-      {
-        "nether_coords": {
-          "type": "label",
-          "text": "hud.st.f3.nether",
-          "shadow": true,
-          "font_scale_factor": 0.9
-        }
-      },
-      {
-        "days_played": {
-          "type": "label",
-          "text": "hud.st.f3.days",
-          "shadow": true,
-          "font_scale_factor": 0.9
-        }
-      },
-      {
-        "chunk_info": {
-          "type": "label",
-          "text": "hud.st.f3.chunk",
-          "shadow": true,
-          "font_scale_factor": 0.9
         }
       }
     ]
@@ -309,7 +398,7 @@
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "toggle_chunks",
+        "source_control_name": "view_chunks",
         "source_property_name": "#toggle_state",
         "target_property_name": "#visible"
       }
@@ -327,7 +416,7 @@
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "toggle_crosshair",
+        "source_control_name": "view_crosshair",
         "source_property_name": "#toggle_state",
         "target_property_name": "#visible"
       }
@@ -345,13 +434,12 @@
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "toggle_fullbright",
+        "source_control_name": "view_fullbright",
         "source_property_name": "#toggle_state",
         "target_property_name": "#visible"
       }
     ]
   },
-
   "st_main_hud_wrapper": {
     "type": "panel",
     "size": ["100%", "100%"],
@@ -359,7 +447,7 @@
     "bindings": [
       {
         "binding_type": "view",
-        "source_control_name": "f1_btn",
+        "source_control_name": "st_f1_view",
         "source_property_name": "(not #toggle_state)",
         "target_property_name": "#visible"
       }
