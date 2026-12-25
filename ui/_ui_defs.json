@@ -1,6 +1,8 @@
 {
   "ui_defs": [
+    "ui/st_common.json",
     "ui/ui_common.json",
+    "ui/start_screen.json",
     "ui/settings_screen.json",
     "ui/play_screen.json",
     "ui/pause_screen.json",
