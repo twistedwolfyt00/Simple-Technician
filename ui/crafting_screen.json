@@ -9,7 +9,10 @@
         "value": [
           {
             "st_dark_crafting_bg@st_common.dark_dialog_background": {
-              "size": [ "100%", "100%" ]
+              "size": [
+                "100%",
+                "100%"
+              ]
             }
           }
         ]

@@ -4,15 +4,27 @@
     "name": "Simple Technician",
     "description": "Pack técnico en Modo Oscuro para PC y Móvil.\n§7Creado por: §bTwistedWolfYT00",
     "uuid": "9c4e7b12-3f8a-4d61-b502-8e1a904c3f77",
-    "version": [ 1, 0, 0 ],
-    "min_engine_version": [ 1, 21, 0 ]
+    "version": [
+      1,
+      0,
+      0
+    ],
+    "min_engine_version": [
+      1,
+      21,
+      0
+    ]
   },
   "modules": [
     {
       "description": "Simple Technician - Technical Dark UI & Visuals",
       "type": "resources",
       "uuid": "4a8d2e91-7c3b-4915-a684-1f0b5e2d8c93",
-      "version": [ 1, 0, 0 ]
+      "version": [
+        1,
+        0,
+        0
+      ]
     }
   ],
   "subpacks": [

@@ -4,35 +4,55 @@
   "dialog_background_opaque": {
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
-    "color": [ 0.90, 0.92, 0.96 ],
+    "color": [
+      0.90,
+      0.92,
+      0.96
+    ],
     "alpha": 0.98
   },
 
   "dialog_background_hollow_1": {
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
-    "color": [ 0.90, 0.92, 0.96 ],
+    "color": [
+      0.90,
+      0.92,
+      0.96
+    ],
     "alpha": 0.98
   },
 
   "dialog_background_hollow_2": {
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
-    "color": [ 0.90, 0.92, 0.96 ],
+    "color": [
+      0.90,
+      0.92,
+      0.96
+    ],
     "alpha": 0.98
   },
 
   "dialog_background_hollow_3": {
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
-    "color": [ 0.90, 0.92, 0.96 ],
+    "color": [
+      0.90,
+      0.92,
+      0.96
+    ],
     "alpha": 0.98
   },
 
   "dialog_background_hollow_4": {
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
-    "color": [ 0.90, 0.92, 0.96 ],
+    "color": [
+      0.90,
+      0.92,
+      0.96
+    ],
     "alpha": 0.98
   }
 }

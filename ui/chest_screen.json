@@ -4,27 +4,55 @@
   "st_hotbar_quick_bar": {
     "type": "stack_panel",
     "orientation": "horizontal",
-    "size": [ "100%c", 22 ],
+    "size": [
+      "100%c",
+      "22px"
+    ],
     "controls": [
       {
         "coalesce_btn@st_common.st_action_button": {
-          "size": [ 24, 22 ],
+          "size": [
+            "24px",
+            "22px"
+          ],
           "$button_text": "",
           "$pressed_button_name": "button.coalesce_stack"
         }
       },
-      { "pad_1": { "type": "panel", "size": [ 2, 22 ] } },
+      {
+        "pad_1": {
+          "type": "panel",
+          "size": [
+            "2px",
+            "22px"
+          ]
+        }
+      },
       {
         "store_all_btn@st_common.st_action_button": {
-          "size": [ 24, 22 ],
+          "size": [
+            "24px",
+            "22px"
+          ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place_inventory"
         }
       },
-      { "pad_2": { "type": "panel", "size": [ 2, 22 ] } },
+      {
+        "pad_2": {
+          "type": "panel",
+          "size": [
+            "2px",
+            "22px"
+          ]
+        }
+      },
       {
         "transfer_all_btn@st_common.st_action_button": {
-          "size": [ 24, 22 ],
+          "size": [
+            "24px",
+            "22px"
+          ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place"
         }
@@ -35,27 +63,55 @@
   "st_side_quick_column": {
     "type": "stack_panel",
     "orientation": "vertical",
-    "size": [ 26, "100%c" ],
+    "size": [
+      "26px",
+      "100%c"
+    ],
     "controls": [
       {
         "side_transfer@st_common.st_action_button": {
-          "size": [ 26, 22 ],
+          "size": [
+            "26px",
+            "22px"
+          ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place"
         }
+      }
+      {
+        "sp_1": {
+          "type": "panel",
+          "size": [
+            "26px",
+            "3px"
+          ]
+        }
       },
-      { "sp_1": { "type": "panel", "size": [ 26, 3 ] } },
       {
         "side_coalesce@st_common.st_action_button": {
-          "size": [ 26, 22 ],
+          "size": [
+            "26px",
+            "22px"
+          ],
           "$button_text": "",
           "$pressed_button_name": "button.coalesce_stack"
         }
       },
-      { "sp_2": { "type": "panel", "size": [ 26, 3 ] } },
+      {
+        "sp_2": {
+          "type": "panel",
+          "size": [
+            "26px",
+            "3px"
+          ]
+        }
+      },
       {
         "side_store@st_common.st_action_button": {
-          "size": [ 26, 22 ],
+          "size": [
+            "26px",
+            "22px"
+          ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place_inventory"
         }
@@ -67,20 +123,40 @@
     "modifications": [
       {
         "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "st_dark_small_chest_bg@st_common.dark_dialog_background": {
+              "size": [
+                "100%",
+                "100%"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "array_name": "controls",
         "operation": "insert_back",
         "value": [
           {
             "st_side_panel@chest.st_side_quick_column": {
               "anchor_from": "top_right",
               "anchor_to": "top_left",
-              "offset": [ 4, 18 ]
+              "offset": [
+                "4px",
+                "18px"
+              ]
             }
           },
           {
             "st_hotbar_controls@chest.st_hotbar_quick_bar": {
               "anchor_from": "bottom_right",
               "anchor_to": "bottom_right",
-              "offset": [ -6, -6 ]
+              "offset": [
+                "-6px",
+                "-6px"
+              ]
             }
           }
         ]
@@ -92,20 +168,40 @@
     "modifications": [
       {
         "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "st_dark_large_chest_bg@st_common.dark_dialog_background": {
+              "size": [
+                "100%",
+                "100%"
+              ]
+            }
+          }
+        ]
+      },
+      {
+        "array_name": "controls",
         "operation": "insert_back",
         "value": [
           {
             "st_side_panel_large@chest.st_side_quick_column": {
               "anchor_from": "top_right",
               "anchor_to": "top_left",
-              "offset": [ 4, 18 ]
+              "offset": [
+                "4px",
+                "18px"
+              ]
             }
           },
           {
             "st_hotbar_controls_large@chest.st_hotbar_quick_bar": {
               "anchor_from": "bottom_right",
               "anchor_to": "bottom_right",
-              "offset": [ -6, -6 ]
+              "offset": [
+                "-6px",
+                "-6px"
+              ]
             }
           }
         ]

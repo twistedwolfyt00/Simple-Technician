@@ -6,7 +6,11 @@
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
     "tiled": false,
-    "color": [ 0.95, 0.95, 0.98 ],
+    "color": [
+      0.95,
+      0.95,
+      0.98
+    ],
     "alpha": 0.96
   },
 
