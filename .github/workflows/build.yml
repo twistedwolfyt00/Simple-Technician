@@ -1,0 +1,36 @@
+name: Build Simple Technician
+
+on:
+  push:
+    branches:
+      - main
+    tags:
+      - "v*"
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Validate JSON files
+        run: |
+          find . -name "*.json" -not -path "./.git/*" -print0 | xargs -0 -n1 python3 -m json.tool > /dev/null
+
+      - name: Package mcpack
+        run: |
+          zip -r Simple-Technician.mcpack manifest.json pack_icon.png ui/ textures/ fogs/ subpacks/
+
+      - name: Upload artifact
+        uses: actions/upload-artifact@v4
+        with:
+          name: Simple-Technician-mcpack
+          path: Simple-Technician.mcpack
+
+      - name: Publish Release
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: Simple-Technician.mcpack
