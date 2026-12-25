@@ -1,0 +1,22 @@
+{
+  "format_version": "1.8.0",
+  "render_controllers": {
+    "controller.render.st_hitbox_rgb": {
+      "geometry": "Geometry.default",
+      "materials": [
+        {
+          "*": "Material.st_hitbox_rgb"
+        }
+      ],
+      "textures": [
+        "Texture.default"
+      ],
+      "overlay_color": {
+        "r": "Math.sin(query.life_time * 180) * 0.5 + 0.5",
+        "g": "Math.sin(query.life_time * 180 + 120) * 0.5 + 0.5",
+        "b": "Math.sin(query.life_time * 180 + 240) * 0.5 + 0.5",
+        "a": 0.85
+      }
+    }
+  }
+}
