@@ -1,0 +1,26 @@
+pack.name=Simple Technician
+pack.description=Pack técnico en Modo Oscuro para PC y Teléfono. Creado por §bTwistedWolfYT00
+
+st.title=Simple Technician
+st.creator=§7Creado por: §bTwistedWolfYT00
+
+st.module.menu= Módulos
+st.module.night_vision= Visión Nocturna
+st.module.rgb_crosshair= Puntero RGB
+st.module.hide_crosshair= Ocultar Puntero
+st.module.rgb_xp= Barra XP RGB
+st.module.chunk_viewer= Visor de Chunks
+st.module.inventory_hud= Inventory HUD
+st.module.f3_debug= Pantalla F3
+
+st.settings.title= Configuración Permanente - Simple Technician
+st.settings.dark_mode= Modo Oscuro Integral
+st.settings.durability= Visor de Durabilidad
+st.settings.slot_counter= Contador de Espacios (19/36)
+st.settings.rgb_hitboxes= Hitboxes RGB de Entidades
+st.settings.reset=§c↺ RESTAURAR AJUSTES DE FÁBRICA
+
+st.trade.special= Special Trades
+st.chest.coalesce=Agrupar Stacks
+st.chest.store_all=Guardar Mochila
+st.chest.quick_transfer=Transferencia Rápida

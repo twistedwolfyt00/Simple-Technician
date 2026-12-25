@@ -1,0 +1,26 @@
+pack.name=Simple Technician
+pack.description=Technical Dark-Mode UI Pack for PC & Mobile. Created by §bTwistedWolfYT00
+
+st.title=Simple Technician
+st.creator=§7Created by: §bTwistedWolfYT00
+
+st.module.menu= Modules
+st.module.night_vision= Night Vision
+st.module.rgb_crosshair= RGB Crosshair
+st.module.hide_crosshair= Hide Crosshair
+st.module.rgb_xp= RGB XP Bar
+st.module.chunk_viewer= Chunk Viewer
+st.module.inventory_hud= Inventory HUD
+st.module.f3_debug= F3 Debug Screen
+
+st.settings.title= Permanent Settings - Simple Technician
+st.settings.dark_mode= Full Dark Mode
+st.settings.durability= Durability Viewer
+st.settings.slot_counter= Slot Counter (19/36)
+st.settings.rgb_hitboxes= RGB Entity Hitboxes
+st.settings.reset=§c↺ RESTORE FACTORY DEFAULTS
+
+st.trade.special= Special Trades
+st.chest.coalesce=Coalesce Stacks
+st.chest.store_all=Store Inventory
+st.chest.quick_transfer=Quick Transfer
