@@ -39,10 +39,6 @@
           "$button_text": "",
           "$pressed_button_name": "button.coalesce_stack"
         }
-      },
-      { "pad_inv": { "type": "panel", "size": [ 3, 22 ] } },
-      {
-        "inv_counter@chest.st_slot_counter_badge": {}
       }
     ]
   },
