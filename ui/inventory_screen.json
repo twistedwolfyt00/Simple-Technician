@@ -13,12 +13,6 @@
     "nineslice_size": 4,
     "size": [ 172, 64 ],
     "alpha": 0.96,
-    "bindings": [
-      {
-        "binding_name": "#hover_text",
-        "binding_name_override": "#shulker_raw_text"
-      }
-    ],
     "controls": [
       {
         "shulker_grid": {

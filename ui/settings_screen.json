@@ -2,26 +2,26 @@
   "namespace": "st_settings",
 
   "st_toggle_row@settings_common.option_toggle": {
-    "size": ["100%", 28],
+    "size": [ "100%", 28 ],
     "$toggle_tts_header": "$option_label"
   },
 
   "st_reset_button@common_buttons.light_text_button": {
-    "size": ["100%", 30],
+    "size": [ "100%", 30 ],
     "$button_text": "st.settings.reset",
     "$pressed_button_name": "button.reset_settings",
     "$default_button_texture": "$dark_button_default",
     "$hover_button_texture": "$dark_button_hover",
     "$pressed_button_texture": "$dark_button_hover",
-    "$default_text_color": [1.0, 0.38, 0.38],
-    "$hover_text_color": [1.0, 0.55, 0.55],
-    "$pressed_text_color": [1.0, 0.25, 0.25]
+    "$default_text_color": [ 1.0, 0.38, 0.38 ],
+    "$hover_text_color": [ 1.0, 0.55, 0.55 ],
+    "$pressed_text_color": [ 1.0, 0.25, 0.25 ]
   },
 
   "st_permanent_config_panel": {
     "type": "stack_panel",
     "orientation": "vertical",
-    "size": ["100%", "100%c"],
+    "size": [ "100%", "100%c" ],
     "controls": [
       {
         "header_label": {
@@ -29,10 +29,10 @@
           "text": "st.settings.title",
           "color": "$st_accent_color",
           "font_scale_factor": 1.1,
-          "size": ["100%", 22]
+          "size": [ "100%", 22 ]
         }
       },
-      { "pad_0": { "type": "panel", "size": ["100%", 4] } },
+      { "pad_0": { "type": "panel", "size": [ "100%", 4 ] } },
       {
         "toggle_dark_mode@st_settings.st_toggle_row": {
           "$option_label": "st.settings.dark_mode",
@@ -65,7 +65,7 @@
           "$toggle_name": "st_rgb_hitboxes"
         }
       },
-      { "pad_1": { "type": "panel", "size": ["100%", 8] } },
+      { "pad_1": { "type": "panel", "size": [ "100%", 8 ] } },
       {
         "reset_factory_btn@st_settings.st_reset_button": {}
       }

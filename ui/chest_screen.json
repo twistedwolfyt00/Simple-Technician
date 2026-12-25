@@ -5,20 +5,17 @@
     "type": "image",
     "texture": "textures/ui/dark_containers/Black",
     "nineslice_size": 2,
-    "size": [ 54, 22 ],
+    "size": [ 48, 22 ],
     "visible": "$st_slot_counter_enabled",
     "controls": [
       {
         "counter_text": {
           "type": "label",
-          "text": " #inventory_occupied_slots/36",
+          "text": " 36",
           "color": "$st_text_primary",
           "font_scale_factor": 0.9,
           "anchor_from": "center",
-          "anchor_to": "center",
-          "bindings": [
-            { "binding_name": "#inventory_occupied_slots" }
-          ]
+          "anchor_to": "center"
         }
       }
     ]
