@@ -1,34 +1,38 @@
 {
-  "namespace": "st_common",
+  "namespace": "common",
 
-  "dark_dialog_background": {
-    "type": "image",
+  "dialog_background_opaque": {
     "texture": "textures/ui/dark_containers/background_panel",
     "nineslice_size": 4,
-    "tiled": false,
-    "color": [ 0.95, 0.95, 0.98 ],
-    "alpha": 0.96
+    "color": [ 0.90, 0.92, 0.96 ],
+    "alpha": 0.98
   },
 
-  "dark_slot_frame": {
-    "type": "image",
-    "texture": "textures/ui/dark_containers/Black",
-    "nineslice_size": 2,
-    "alpha": 0.85
+  "dialog_background_hollow_1": {
+    "texture": "textures/ui/dark_containers/background_panel",
+    "nineslice_size": 4,
+    "color": [ 0.90, 0.92, 0.96 ],
+    "alpha": 0.98
   },
 
-  "st_action_button@common_buttons.light_text_button": {
-    "$default_button_texture": "textures/ui/dark_containers/NormalButtonStroke",
-    "$hover_button_texture": "textures/ui/dark_containers/NormalButtonThinStroke",
-    "$pressed_button_texture": "textures/ui/dark_containers/NormalButtonThin",
-    "$default_text_color": "$st_text_primary",
-    "$hover_text_color": "$st_accent_color",
-    "$pressed_text_color": "$st_accent_color"
+  "dialog_background_hollow_2": {
+    "texture": "textures/ui/dark_containers/background_panel",
+    "nineslice_size": 4,
+    "color": [ 0.90, 0.92, 0.96 ],
+    "alpha": 0.98
   },
 
-  "st_icon_button@common_buttons.light_content_button": {
-    "$default_button_texture": "textures/ui/dark_containers/NormalButtonStroke",
-    "$hover_button_texture": "textures/ui/dark_containers/NormalButtonThinStroke",
-    "$pressed_button_texture": "textures/ui/dark_containers/NormalButtonThin"
+  "dialog_background_hollow_3": {
+    "texture": "textures/ui/dark_containers/background_panel",
+    "nineslice_size": 4,
+    "color": [ 0.90, 0.92, 0.96 ],
+    "alpha": 0.98
+  },
+
+  "dialog_background_hollow_4": {
+    "texture": "textures/ui/dark_containers/background_panel",
+    "nineslice_size": 4,
+    "color": [ 0.90, 0.92, 0.96 ],
+    "alpha": 0.98
   }
 }

@@ -25,63 +25,80 @@
     "next": "@hud.st_rgb_color_anim"
   },
 
-  "st_f1_hide_button@common.button": {
-    "size": [ 24, 22 ],
-    "$pressed_button_name": "button.st_toggle_f1",
+  "st_f1_toggle@common.toggle": {
+    "size": [ 26, 22 ],
+    "$toggle_name": "st_f1_toggle",
+    "$toggle_default_state": false,
     "controls": [
       {
-        "default@st_common.dark_dialog_background": {
+        "unchecked@st_common.dark_dialog_background": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "F1", "color": "$st_text_primary", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "F1", "color": "$st_text_primary", "font_scale_factor": 0.9 } }
           ]
         }
       },
       {
-        "hover@st_common.dark_dialog_background": {
+        "checked@st_common.dark_dialog_background": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "F1", "color": "$st_accent_color", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "§bF1", "font_scale_factor": 0.9 } }
           ]
         }
       },
       {
-        "pressed@st_common.dark_dialog_background": {
+        "unchecked_hover@st_common.dark_dialog_background": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "F1", "color": "$st_accent_color", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "§bF1", "font_scale_factor": 0.9 } }
+          ]
+        }
+      },
+      {
+        "checked_hover@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "t": { "type": "label", "text": "§bF1", "font_scale_factor": 0.9 } }
           ]
         }
       }
     ]
   },
 
-  "st_mobile_menu_button@common.button": {
-    "size": [ 48, 22 ],
-    "$pressed_button_name": "button.st_open_modules",
-    "visible": "$touch",
+  "st_menu_toggle@common.toggle": {
+    "size": [ 52, 22 ],
+    "$toggle_name": "st_menu_toggle",
+    "$toggle_default_state": false,
     "controls": [
       {
-        "default@st_common.dark_dialog_background": {
+        "unchecked@st_common.dark_dialog_background": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "st.module.menu", "color": "$st_text_primary", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "st.module.menu", "color": "$st_text_primary", "font_scale_factor": 0.85 } }
           ]
         }
       },
       {
-        "hover@st_common.dark_dialog_background": {
+        "checked@st_common.dark_dialog_background": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "st.module.menu", "color": "$st_accent_color", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "§b Cerrar", "font_scale_factor": 0.85 } }
           ]
         }
       },
       {
-        "pressed@st_common.dark_dialog_background": {
+        "unchecked_hover@st_common.dark_dialog_background": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "st.module.menu", "color": "$st_accent_color", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "st.module.menu", "color": "$st_accent_color", "font_scale_factor": 0.85 } }
+          ]
+        }
+      },
+      {
+        "checked_hover@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "t": { "type": "label", "text": "§b Cerrar", "font_scale_factor": 0.85 } }
           ]
         }
       }
@@ -91,7 +108,7 @@
   "st_custom_crosshair": {
     "type": "image",
     "texture": "textures/ui/crosshair/cross_dot",
-    "size": [ 16, 16 ],
+    "size": [ 18, 18 ],
     "anchor_from": "center",
     "anchor_to": "center",
     "color": "@hud.st_rgb_color_anim",
@@ -155,9 +172,53 @@
     ]
   },
 
+  "st_adv_option_toggle@common.toggle": {
+    "size": [ "100%", 20 ],
+    "controls": [
+      {
+        "unchecked@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "$opt_text_off", "color": "$st_text_primary", "font_scale_factor": 0.8 } }
+          ]
+        }
+      },
+      {
+        "checked@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "$opt_text_on", "color": "$st_accent_color", "font_scale_factor": 0.8 } }
+          ]
+        }
+      },
+      {
+        "unchecked_hover@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "$opt_text_off", "color": "$st_accent_color", "font_scale_factor": 0.8 } }
+          ]
+        }
+      },
+      {
+        "checked_hover@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "$opt_text_on", "color": "$st_accent_color", "font_scale_factor": 0.8 } }
+          ]
+        }
+      }
+    ]
+  },
   "st_modules_floating_menu@st_common.dark_dialog_background": {
-    "size": [ 150, 180 ],
-    "visible": false,
+    "size": [ 175, 215 ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "menu_toggle_ctrl",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
     "controls": [
       {
         "modules_list": {
@@ -170,58 +231,75 @@
             {
               "mod_title": {
                 "type": "label",
-                "text": "st.module.menu",
-                "color": "$st_accent_color",
+                "text": "§b Configuración Avanzada",
                 "size": [ "100%", 18 ]
               }
             },
             {
-              "btn_nv@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.module.night_vision",
-                "$pressed_button_name": "button.st_mod_nv"
+              "opt_nv@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_nv",
+                "$opt_text_off": " Visión Nocturna: §cOFF",
+                "$opt_text_on": " Visión Nocturna: §aON"
               }
             },
             {
-              "btn_cross_rgb@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.module.rgb_crosshair",
-                "$pressed_button_name": "button.st_mod_cross_rgb"
+              "opt_cross_rgb@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_cross_rgb",
+                "$toggle_default_state": true,
+                "$opt_text_off": " Puntero RGB: §cOFF",
+                "$opt_text_on": " Puntero RGB: §aON"
               }
             },
             {
-              "btn_cross_hide@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.module.hide_crosshair",
-                "$pressed_button_name": "button.st_mod_cross_hide"
+              "opt_cross_hide@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_cross_hide",
+                "$opt_text_off": " Ocultar Cruz: §cNO",
+                "$opt_text_on": " Ocultar Cruz: §aSÍ"
               }
             },
             {
-              "btn_xp_rgb@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.module.rgb_xp",
-                "$pressed_button_name": "button.st_mod_xp_rgb"
+              "opt_cross_size@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_cross_size",
+                "$opt_text_off": " Tamaño Cruz: §fNormal (16px)",
+                "$opt_text_on": " Tamaño Cruz: §eGrande (24px)"
               }
             },
             {
-              "btn_chunks@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.module.chunk_viewer",
-                "$pressed_button_name": "button.st_mod_chunks"
+              "opt_xp_rgb@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_xp_rgb",
+                "$toggle_default_state": true,
+                "$opt_text_off": " Barra XP RGB: §cOFF",
+                "$opt_text_on": " Barra XP RGB: §aON"
               }
             },
             {
-              "btn_inv_hud@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.module.inventory_hud",
-                "$pressed_button_name": "button.st_mod_invhud"
+              "opt_chunks@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_chunks",
+                "$opt_text_off": " Visor Chunks: §cOFF",
+                "$opt_text_on": " Visor Chunks: §aON"
               }
             },
             {
-              "btn_f3@st_common.st_action_button": {
+              "opt_invhud@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_invhud",
+                "$opt_text_off": " Inventory HUD: §cOFF",
+                "$opt_text_on": " Inventory HUD: §aON"
+              }
+            },
+            {
+              "opt_f3@hud.st_adv_option_toggle": {
+                "$toggle_name": "st_opt_f3",
+                "$toggle_default_state": true,
+                "$opt_text_off": " Pantalla F3: §cOFF",
+                "$opt_text_on": " Pantalla F3: §aON"
+              }
+            },
+            { "pad_rst": { "type": "panel", "size": [ "100%", 4 ] } },
+            {
+              "btn_reset_all@st_common.st_action_button": {
                 "size": [ "100%", 20 ],
-                "$button_text": "st.module.f3_debug",
-                "$pressed_button_name": "button.st_mod_f3"
+                "$button_text": "st.settings.reset",
+                "$pressed_button_name": "button.reset_settings"
               }
             }
           ]
@@ -238,27 +316,6 @@
     "color": "@hud.st_rgb_color_anim"
   },
 
-  "boss_health_panel": {
-    "modifications": [
-      {
-        "array_name": "controls",
-        "operation": "insert_front",
-        "value": [
-          {
-            "st_dynamic_boss_frame": {
-              "type": "image",
-              "texture": "textures/ui/boss_bars/dragon_frame",
-              "size": [ 196, 22 ],
-              "anchor_from": "top_middle",
-              "anchor_to": "top_middle",
-              "offset": [ 0, -4 ]
-            }
-          }
-        ]
-      }
-    ]
-  },
-
   "root_panel": {
     "modifications": [
       {
@@ -273,17 +330,17 @@
             }
           },
           {
-            "st_top_left_menu@hud.st_mobile_menu_button": {
-              "anchor_from": "top_middle",
-              "anchor_to": "top_right",
-              "offset": [ -68, 2 ]
+            "menu_toggle_ctrl@hud.st_menu_toggle": {
+              "anchor_from": "top_left",
+              "anchor_to": "top_left",
+              "offset": [ 6, 62 ]
             }
           },
           {
-            "st_top_right_f1@hud.st_f1_hide_button": {
-              "anchor_from": "top_middle",
-              "anchor_to": "top_left",
-              "offset": [ 68, 2 ]
+            "f1_toggle_ctrl@hud.st_f1_toggle": {
+              "anchor_from": "top_right",
+              "anchor_to": "top_right",
+              "offset": [ -6, 6 ]
             }
           },
           {
