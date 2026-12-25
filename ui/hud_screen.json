@@ -25,22 +25,72 @@
     "next": "@hud.st_rgb_color_anim"
   },
 
-  "st_f1_hide_button@st_common.st_action_button": {
-    "size": [ 24, 20 ],
-    "$button_text": "F1",
-    "$pressed_button_name": "button.st_toggle_f1"
+  "st_f1_hide_button@common.button": {
+    "size": [ 24, 22 ],
+    "$pressed_button_name": "button.st_toggle_f1",
+    "controls": [
+      {
+        "default@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "F1", "color": "$st_text_primary", "font_scale_factor": 0.9 } }
+          ]
+        }
+      },
+      {
+        "hover@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "F1", "color": "$st_accent_color", "font_scale_factor": 0.9 } }
+          ]
+        }
+      },
+      {
+        "pressed@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "F1", "color": "$st_accent_color", "font_scale_factor": 0.9 } }
+          ]
+        }
+      }
+    ]
   },
 
-  "st_mobile_menu_button@st_common.st_action_button": {
-    "size": [ 48, 20 ],
-    "$button_text": "st.module.menu",
+  "st_mobile_menu_button@common.button": {
+    "size": [ 48, 22 ],
     "$pressed_button_name": "button.st_open_modules",
-    "visible": "$touch"
+    "visible": "$touch",
+    "controls": [
+      {
+        "default@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "st.module.menu", "color": "$st_text_primary", "font_scale_factor": 0.85 } }
+          ]
+        }
+      },
+      {
+        "hover@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "st.module.menu", "color": "$st_accent_color", "font_scale_factor": 0.85 } }
+          ]
+        }
+      },
+      {
+        "pressed@st_common.dark_dialog_background": {
+          "size": [ "100%", "100%" ],
+          "controls": [
+            { "lbl": { "type": "label", "text": "st.module.menu", "color": "$st_accent_color", "font_scale_factor": 0.85 } }
+          ]
+        }
+      }
+    ]
   },
 
   "st_custom_crosshair": {
     "type": "image",
-    "texture": "textures/ui/crosshair/crosshair_1",
+    "texture": "textures/ui/crosshair/cross_dot",
     "size": [ 16, 16 ],
     "anchor_from": "center",
     "anchor_to": "center",
@@ -69,39 +119,17 @@
     "visible": "$st_f3_default",
     "controls": [
       {
-        "xyz_line": {
-          "type": "label",
-          "text": "§cX: §f#x  §aY: §f#y  §bZ: §f#z",
-          "shadow": true,
-          "font_scale_factor": 0.9,
-          "bindings": [
-            { "binding_name": "#player_position_text", "binding_name_override": "#x" }
-          ]
-        }
-      },
-      {
         "nether_line": {
           "type": "label",
-          "text": "§6 Nether: §eX/8 , Z/8",
+          "text": "§6 Nether: §e(X ÷ 8 , Z ÷ 8)",
           "shadow": true,
           "font_scale_factor": 0.85
         }
       },
       {
-        "days_line": {
-          "type": "label",
-          "text": "§e Días: §f#world_day",
-          "shadow": true,
-          "font_scale_factor": 0.85,
-          "bindings": [
-            { "binding_name": "#world_day" }
-          ]
-        }
-      },
-      {
         "chunk_line": {
           "type": "label",
-          "text": "§a Chunk / Subchunk",
+          "text": "§a Chunk: §f16x16  §bSubchunk: §f16",
           "shadow": true,
           "font_scale_factor": 0.85
         }
@@ -112,26 +140,23 @@
   "st_durability_hud": {
     "type": "stack_panel",
     "orientation": "vertical",
-    "size": [ 52, "100%c" ],
+    "size": [ 48, 22 ],
     "visible": "$st_durability_enabled",
     "controls": [
       {
-        "durability_label": {
+        "durability_icon": {
           "type": "label",
-          "text": " #item_durability",
-          "color": "$st_text_primary",
+          "text": "",
+          "color": "$st_accent_color",
           "shadow": true,
-          "font_scale_factor": 0.85,
-          "bindings": [
-            { "binding_name": "#item_durability" }
-          ]
+          "font_scale_factor": 1.0
         }
       }
     ]
   },
 
   "st_modules_floating_menu@st_common.dark_dialog_background": {
-    "size": [ 145, 175 ],
+    "size": [ 150, 180 ],
     "visible": false,
     "controls": [
       {
@@ -205,49 +230,6 @@
     ]
   },
 
-  "st_temp_inventory_hud@st_common.dark_dialog_background": {
-    "size": [ 114, 42 ],
-    "visible": false,
-    "controls": [
-      {
-        "inv_hud_grid": {
-          "type": "grid",
-          "size": [ 108, 36 ],
-          "grid_dimensions": [ 9, 3 ],
-          "anchor_from": "center",
-          "anchor_to": "center",
-          "collection_name": "inventory_items",
-          "grid_item_template": "st_common.dark_slot_frame"
-        }
-      }
-    ]
-  },
-
-  "st_temp_chunk_viewer@st_common.dark_dialog_background": {
-    "size": [ 78, 78 ],
-    "visible": false,
-    "controls": [
-      {
-        "compass_n": {
-          "type": "label",
-          "text": "§bN",
-          "anchor_from": "top_middle",
-          "anchor_to": "top_middle",
-          "font_scale_factor": 0.8
-        }
-      },
-      {
-        "slime_status": {
-          "type": "label",
-          "text": "§aSlime Chunk",
-          "anchor_from": "bottom_middle",
-          "anchor_to": "bottom_middle",
-          "font_scale_factor": 0.75
-        }
-      }
-    ]
-  },
-
   "experience_bar_nub": {
     "color": "@hud.st_rgb_color_anim"
   },
@@ -287,43 +269,28 @@
             "st_f3_overlay@hud.st_f3_debug_panel": {
               "anchor_from": "top_left",
               "anchor_to": "top_left",
-              "offset": [ 6, 6 ]
+              "offset": [ 6, 36 ]
             }
           },
           {
-            "st_top_right_controls": {
-              "type": "stack_panel",
-              "orientation": "horizontal",
-              "size": [ "100%c", 20 ],
-              "anchor_from": "top_right",
+            "st_top_left_menu@hud.st_mobile_menu_button": {
+              "anchor_from": "top_middle",
               "anchor_to": "top_right",
-              "offset": [ -6, 6 ],
-              "controls": [
-                { "menu_btn@hud.st_mobile_menu_button": {} },
-                { "pad_top": { "type": "panel", "size": [ 4, 20 ] } },
-                { "f1_btn@hud.st_f1_hide_button": {} }
-              ]
+              "offset": [ -68, 2 ]
+            }
+          },
+          {
+            "st_top_right_f1@hud.st_f1_hide_button": {
+              "anchor_from": "top_middle",
+              "anchor_to": "top_left",
+              "offset": [ 68, 2 ]
             }
           },
           {
             "st_durability_overlay@hud.st_durability_hud": {
               "anchor_from": "bottom_right",
               "anchor_to": "bottom_right",
-              "offset": [ -6, -28 ]
-            }
-          },
-          {
-            "st_inv_hud_overlay@hud.st_temp_inventory_hud": {
-              "anchor_from": "bottom_left",
-              "anchor_to": "bottom_left",
-              "offset": [ 6, -28 ]
-            }
-          },
-          {
-            "st_chunk_overlay@hud.st_temp_chunk_viewer": {
-              "anchor_from": "top_right",
-              "anchor_to": "top_right",
-              "offset": [ -6, 32 ]
+              "offset": [ -8, -32 ]
             }
           },
           {
