@@ -365,9 +365,72 @@
       }
     ]
   },
+  "st_boss_bar_empty": {
+    "type": "image",
+    "size": [
+      "182px",
+      "14px"
+    ],
+    "texture": "textures/ui/boss_bars/ender_dragon_empty_progress_bar",
+    "bindings": [
+      {
+        "binding_name": "#boss_name",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "('textures/ui/boss_bars/' + ((#boss_name - 'Wither') = #boss_name ? ((#boss_name - 'Raid') = #boss_name ? 'ender_dragon_empty_progress_bar' : 'raid_empty_progress_bar') : 'wither_empty_progress_bar'))",
+        "target_property_name": "#texture"
+      }
+    ]
+  },
+
+  "st_boss_bar_filled": {
+    "type": "image",
+    "size": [
+      "182px",
+      "14px"
+    ],
+    "clip_direction": "left",
+    "texture": "textures/ui/boss_bars/ender_dragon_filled_progress_bar",
+    "bindings": [
+      {
+        "binding_name": "#boss_name",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars"
+      },
+      {
+        "binding_name": "#progress_percentage",
+        "binding_type": "collection",
+        "binding_collection_name": "boss_bars",
+        "binding_name_override": "#clip_ratio"
+      },
+      {
+        "binding_type": "view",
+        "source_property_name": "('textures/ui/boss_bars/' + ((#boss_name - 'Wither') = #boss_name ? ((#boss_name - 'Raid') = #boss_name ? 'ender_dragon_filled_progress_bar' : 'raid_filled_progress_bar') : 'wither_filled_progress_bar'))",
+        "target_property_name": "#texture"
+      }
+    ]
+  },
 
   "boss_health_bar": {
-    "texture": "textures/ui/boss_bars/boss_bar_dynamic"
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "st_boss_empty@hud.st_boss_bar_empty": {}
+          },
+          {
+            "st_boss_filled@hud.st_boss_bar_filled": {
+              "layer": 2
+            }
+          }
+        ]
+      }
+    ]
   },
 
   "root_panel": {
