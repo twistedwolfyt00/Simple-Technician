@@ -1,12 +1,17 @@
 {
   "namespace": "crafting",
 
+  "st_shulker_cell": {
+    "type": "image",
+    "texture": "textures/ui/shulker_preview/cell",
+    "size": [ 18, 18 ]
+  },
+
   "st_shulker_preview_box": {
     "type": "image",
-    "texture": "textures/ui/dark_containers/background_panel",
+    "texture": "textures/ui/shulker_preview/bg",
     "nineslice_size": 4,
-    "size":,
-    "color": [0.92, 0.93, 0.98],
+    "size": [ 172, 64 ],
     "alpha": 0.96,
     "bindings": [
       {
@@ -18,12 +23,12 @@
       {
         "shulker_grid": {
           "type": "grid",
-          "size":,
-          "grid_dimensions":,
+          "size": [ 162, 54 ],
+          "grid_dimensions": [ 9, 3 ],
           "anchor_from": "center",
           "anchor_to": "center",
           "collection_name": "shulker_preview_items",
-          "grid_item_template": "st_common.dark_slot_frame"
+          "grid_item_template": "crafting.st_shulker_cell"
         }
       }
     ]
@@ -32,16 +37,16 @@
   "st_inv_quick_buttons": {
     "type": "stack_panel",
     "orientation": "horizontal",
-    "size": ["100%c", 22],
+    "size": [ "100%c", 22 ],
     "controls": [
       {
         "inv_coalesce@st_common.st_action_button": {
-          "size":,
+          "size": [ 24, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.coalesce_stack"
         }
       },
-      { "pad_inv": { "type": "panel", "size": [3, 22] } },
+      { "pad_inv": { "type": "panel", "size": [ 3, 22 ] } },
       {
         "inv_counter@chest.st_slot_counter_badge": {}
       }
@@ -58,7 +63,7 @@
             "st_inv_tools@crafting.st_inv_quick_buttons": {
               "anchor_from": "bottom_right",
               "anchor_to": "bottom_right",
-              "offset": [-6, -6]
+              "offset": [ -6, -6 ]
             }
           }
         ]

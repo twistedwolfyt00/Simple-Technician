@@ -1,0 +1,22 @@
+{
+  "namespace": "start",
+
+  "start_screen_content": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "st_dark_start_tint": {
+              "type": "image",
+              "texture": "textures/ui/dark_containers/Black",
+              "size": [ "100%", "100%" ],
+              "alpha": 0.35
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

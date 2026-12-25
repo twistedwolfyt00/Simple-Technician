@@ -2,7 +2,7 @@
   "namespace": "play",
 
   "st_import_world_button@st_common.st_action_button": {
-    "size":,
+    "size": [ 110, 24 ],
     "$button_text": " Importar Mundo",
     "$pressed_button_name": "button.import_world",
     "bindings": [
@@ -22,13 +22,13 @@
           {
             "st_import_bar": {
               "type": "panel",
-              "size": ["100%", 30],
+              "size": [ "100%", 30 ],
               "controls": [
                 {
                   "import_btn@play.st_import_world_button": {
                     "anchor_from": "right_middle",
                     "anchor_to": "right_middle",
-                    "offset": [-4, 0]
+                    "offset": [ -4, 0 ]
                   }
                 }
               ]

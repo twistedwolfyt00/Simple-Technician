@@ -4,27 +4,27 @@
   "st_trade_quick_bar": {
     "type": "stack_panel",
     "orientation": "horizontal",
-    "size": ["100%c", 22],
+    "size": [ "100%c", 22 ],
     "controls": [
       {
         "trade_once_btn@st_common.st_action_button": {
-          "size":,
+          "size": [ 42, 22 ],
           "$button_text": " x1",
           "$pressed_button_name": "button.trade_once"
         }
       },
-      { "pad_t1": { "type": "panel", "size": [3, 22] } },
+      { "pad_t1": { "type": "panel", "size": [ 3, 22 ] } },
       {
         "trade_all_btn@st_common.st_action_button": {
-          "size":,
+          "size": [ 48, 22 ],
           "$button_text": " Todo",
           "$pressed_button_name": "button.trade_all"
         }
       },
-      { "pad_t2": { "type": "panel", "size": [3, 22] } },
+      { "pad_t2": { "type": "panel", "size": [ 3, 22 ] } },
       {
         "trade_close_btn@st_common.st_action_button": {
-          "size":,
+          "size": [ 22, 22 ],
           "$button_text": "§cX",
           "$pressed_button_name": "button.menu_exit"
         }
@@ -35,7 +35,7 @@
   "special_trade_row": {
     "type": "stack_panel",
     "orientation": "horizontal",
-    "size": ["100%", 20],
+    "size": [ "100%", 20 ],
     "bindings": [
       {
         "binding_type": "collection",
@@ -52,7 +52,7 @@
     "controls": [
       {
         "item_renderer@common.item_renderer": {
-          "size":,
+          "size": [ 16, 16 ],
           "bindings": [
             {
               "binding_type": "collection",
@@ -63,14 +63,14 @@
           ]
         }
       },
-      { "pad_st": { "type": "panel", "size": [4, 16] } },
+      { "pad_st": { "type": "panel", "size": [ 4, 16 ] } },
       {
         "enchant_label": {
           "type": "label",
           "text": "#special_hover",
           "color": "$st_text_primary",
           "font_scale_factor": 0.78,
-          "size": ["fill", 18],
+          "size": [ "fill", 18 ],
           "bindings": [
             {
               "binding_type": "collection",
@@ -85,13 +85,13 @@
   },
 
   "st_special_trades_panel@st_common.dark_dialog_background": {
-    "size": [125, "100%"],
+    "size": [ 125, "100%" ],
     "controls": [
       {
         "special_stack": {
           "type": "stack_panel",
           "orientation": "vertical",
-          "size": ["100% - 10px", "100% - 10px"],
+          "size": [ "100% - 10px", "100% - 10px" ],
           "anchor_from": "center",
           "anchor_to": "center",
           "controls": [
@@ -101,14 +101,14 @@
                 "text": "st.trade.special",
                 "color": "$st_accent_color",
                 "font_scale_factor": 0.95,
-                "size": ["100%", 18]
+                "size": [ "100%", 18 ]
               }
             },
             {
               "special_list": {
                 "type": "stack_panel",
                 "orientation": "vertical",
-                "size": ["100%", "fill"],
+                "size": [ "100%", "fill" ],
                 "collection_name": "trades",
                 "factory": {
                   "name": "special_trade_factory",
@@ -170,7 +170,7 @@
         "value": [
           {
             "st_dark_trade_bg@st_common.dark_dialog_background": {
-              "size": ["100%", "100%"]
+              "size": [ "100%", "100%" ]
             }
           }
         ]
@@ -183,14 +183,14 @@
             "st_top_trade_tools@trade2.st_trade_quick_bar": {
               "anchor_from": "top_middle",
               "anchor_to": "bottom_middle",
-              "offset": [0, -4]
+              "offset": [ 0, -4 ]
             }
           },
           {
             "st_special_side@trade2.st_special_trades_panel": {
               "anchor_from": "top_right",
               "anchor_to": "top_left",
-              "offset": [4, 0]
+              "offset": [ 4, 0 ]
             }
           }
         ]

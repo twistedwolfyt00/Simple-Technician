@@ -5,7 +5,7 @@
     "type": "image",
     "texture": "textures/ui/dark_containers/Black",
     "nineslice_size": 2,
-    "size":,
+    "size": [ 54, 22 ],
     "visible": "$st_slot_counter_enabled",
     "controls": [
       {
@@ -27,27 +27,27 @@
   "st_hotbar_quick_bar": {
     "type": "stack_panel",
     "orientation": "horizontal",
-    "size": ["100%c", 22],
+    "size": [ "100%c", 22 ],
     "controls": [
       {
         "coalesce_btn@st_common.st_action_button": {
-          "size":,
+          "size": [ 24, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.coalesce_stack"
         }
       },
-      { "pad_1": { "type": "panel", "size": [2, 22] } },
+      { "pad_1": { "type": "panel", "size": [ 2, 22 ] } },
       {
         "store_all_btn@st_common.st_action_button": {
-          "size":,
+          "size": [ 24, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place_inventory"
         }
       },
-      { "pad_2": { "type": "panel", "size": [2, 22] } },
+      { "pad_2": { "type": "panel", "size": [ 2, 22 ] } },
       {
         "transfer_all_btn@st_common.st_action_button": {
-          "size":,
+          "size": [ 24, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place"
         }
@@ -58,27 +58,27 @@
   "st_side_quick_column": {
     "type": "stack_panel",
     "orientation": "vertical",
-    "size": [26, "100%c"],
+    "size": [ 26, "100%c" ],
     "controls": [
       {
         "side_transfer@st_common.st_action_button": {
-          "size":,
+          "size": [ 26, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place"
         }
       },
-      { "sp_1": { "type": "panel", "size": [26, 3] } },
+      { "sp_1": { "type": "panel", "size": [ 26, 3 ] } },
       {
         "side_coalesce@st_common.st_action_button": {
-          "size":,
+          "size": [ 26, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.coalesce_stack"
         }
       },
-      { "sp_2": { "type": "panel", "size": [26, 3] } },
+      { "sp_2": { "type": "panel", "size": [ 26, 3 ] } },
       {
         "side_store@st_common.st_action_button": {
-          "size":,
+          "size": [ 26, 22 ],
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place_inventory"
         }
@@ -96,21 +96,21 @@
             "st_side_panel@chest.st_side_quick_column": {
               "anchor_from": "top_right",
               "anchor_to": "top_left",
-              "offset": [4, 18]
+              "offset": [ 4, 18 ]
             }
           },
           {
             "st_hotbar_controls@chest.st_hotbar_quick_bar": {
               "anchor_from": "bottom_right",
               "anchor_to": "bottom_right",
-              "offset": [-6, -6]
+              "offset": [ -6, -6 ]
             }
           },
           {
             "st_counter@chest.st_slot_counter_badge": {
               "anchor_from": "bottom_left",
               "anchor_to": "bottom_left",
-              "offset": [6, -6]
+              "offset": [ 6, -6 ]
             }
           }
         ]
@@ -128,21 +128,21 @@
             "st_side_panel_large@chest.st_side_quick_column": {
               "anchor_from": "top_right",
               "anchor_to": "top_left",
-              "offset": [4, 18]
+              "offset": [ 4, 18 ]
             }
           },
           {
             "st_hotbar_controls_large@chest.st_hotbar_quick_bar": {
               "anchor_from": "bottom_right",
               "anchor_to": "bottom_right",
-              "offset": [-6, -6]
+              "offset": [ -6, -6 ]
             }
           },
           {
             "st_counter_large@chest.st_slot_counter_badge": {
               "anchor_from": "bottom_left",
               "anchor_to": "bottom_left",
-              "offset": [6, -6]
+              "offset": [ 6, -6 ]
             }
           }
         ]
