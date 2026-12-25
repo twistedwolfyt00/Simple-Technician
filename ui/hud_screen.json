@@ -26,39 +26,39 @@
   },
 
   "st_f1_toggle@common.toggle": {
-    "size": [ 26, 22 ],
+    "size": [ 28, 22 ],
     "$toggle_name": "st_f1_toggle",
     "$toggle_default_state": false,
     "controls": [
       {
-        "unchecked@st_common.dark_dialog_background": {
+        "unchecked@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "F1", "color": "$st_text_primary", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "§fF1", "shadow": true, "font_scale_factor": 0.9 } }
           ]
         }
       },
       {
-        "checked@st_common.dark_dialog_background": {
+        "checked@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "§bF1", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "§bF1", "shadow": true, "font_scale_factor": 0.9 } }
           ]
         }
       },
       {
-        "unchecked_hover@st_common.dark_dialog_background": {
+        "unchecked_hover@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "§bF1", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "§bF1", "shadow": true, "font_scale_factor": 0.9 } }
           ]
         }
       },
       {
-        "checked_hover@st_common.dark_dialog_background": {
+        "checked_hover@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "§bF1", "font_scale_factor": 0.9 } }
+            { "t": { "type": "label", "text": "§bF1", "shadow": true, "font_scale_factor": 0.9 } }
           ]
         }
       }
@@ -66,45 +66,44 @@
   },
 
   "st_menu_toggle@common.toggle": {
-    "size": [ 52, 22 ],
+    "size": [ 58, 22 ],
     "$toggle_name": "st_menu_toggle",
     "$toggle_default_state": false,
     "controls": [
       {
-        "unchecked@st_common.dark_dialog_background": {
+        "unchecked@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "st.module.menu", "color": "$st_text_primary", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "§f Módulos", "shadow": true, "font_scale_factor": 0.85 } }
           ]
         }
       },
       {
-        "checked@st_common.dark_dialog_background": {
+        "checked@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "§b Cerrar", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "§b Cerrar", "shadow": true, "font_scale_factor": 0.85 } }
           ]
         }
       },
       {
-        "unchecked_hover@st_common.dark_dialog_background": {
+        "unchecked_hover@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "st.module.menu", "color": "$st_accent_color", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "§b Módulos", "shadow": true, "font_scale_factor": 0.85 } }
           ]
         }
       },
       {
-        "checked_hover@st_common.dark_dialog_background": {
+        "checked_hover@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "t": { "type": "label", "text": "§b Cerrar", "font_scale_factor": 0.85 } }
+            { "t": { "type": "label", "text": "§b Cerrar", "shadow": true, "font_scale_factor": 0.85 } }
           ]
         }
       }
     ]
   },
-
   "st_custom_crosshair": {
     "type": "image",
     "texture": "textures/ui/crosshair/cross_dot",
@@ -121,9 +120,7 @@
         "array_name": "controls",
         "operation": "insert_front",
         "value": [
-          {
-            "st_crosshair_overlay@hud.st_custom_crosshair": {}
-          }
+          { "st_crosshair_overlay@hud.st_custom_crosshair": {} }
         ]
       }
     ]
@@ -172,43 +169,76 @@
     ]
   },
 
+  "st_mini_slot": {
+    "type": "panel",
+    "size": [ 16, 16 ],
+    "controls": [
+      { "bg@st_common.dark_slot_frame": { "size": [ "100%", "100%" ] } },
+      { "ico@common.item_renderer": { "size": [ 14, 14 ], "layer": 4 } },
+      { "qty@common.stack_count_label": { "font_scale_factor": 0.7, "layer": 8 } }
+    ]
+  },
+
+  "st_inv_preview_box@st_common.dark_dialog_background": {
+    "size": [ 150, 54 ],
+    "bindings": [
+      {
+        "binding_type": "view",
+        "source_control_name": "opt_invhud",
+        "source_property_name": "#toggle_state",
+        "target_property_name": "#visible"
+      }
+    ],
+    "controls": [
+      {
+        "grid_slots": {
+          "type": "grid",
+          "size": [ 144, 48 ],
+          "grid_dimensions": [ 9, 3 ],
+          "collection_name": "inventory_items",
+          "grid_item_template": "hud.st_mini_slot"
+        }
+      }
+    ]
+  },
   "st_adv_option_toggle@common.toggle": {
     "size": [ "100%", 20 ],
     "controls": [
       {
-        "unchecked@st_common.dark_dialog_background": {
+        "unchecked@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "$opt_text_off", "color": "$st_text_primary", "font_scale_factor": 0.8 } }
+            { "lbl": { "type": "label", "text": "$opt_text_off", "shadow": true, "font_scale_factor": 0.8 } }
           ]
         }
       },
       {
-        "checked@st_common.dark_dialog_background": {
+        "checked@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "$opt_text_on", "color": "$st_accent_color", "font_scale_factor": 0.8 } }
+            { "lbl": { "type": "label", "text": "$opt_text_on", "shadow": true, "font_scale_factor": 0.8 } }
           ]
         }
       },
       {
-        "unchecked_hover@st_common.dark_dialog_background": {
+        "unchecked_hover@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "$opt_text_off", "color": "$st_accent_color", "font_scale_factor": 0.8 } }
+            { "lbl": { "type": "label", "text": "$opt_text_off", "shadow": true, "font_scale_factor": 0.8 } }
           ]
         }
       },
       {
-        "checked_hover@st_common.dark_dialog_background": {
+        "checked_hover@st_common.dark_button_box": {
           "size": [ "100%", "100%" ],
           "controls": [
-            { "lbl": { "type": "label", "text": "$opt_text_on", "color": "$st_accent_color", "font_scale_factor": 0.8 } }
+            { "lbl": { "type": "label", "text": "$opt_text_on", "shadow": true, "font_scale_factor": 0.8 } }
           ]
         }
       }
     ]
   },
+
   "st_modules_floating_menu@st_common.dark_dialog_background": {
     "size": [ 175, 215 ],
     "bindings": [
@@ -228,93 +258,25 @@
           "anchor_from": "center",
           "anchor_to": "center",
           "controls": [
-            {
-              "mod_title": {
-                "type": "label",
-                "text": "§b Configuración Avanzada",
-                "size": [ "100%", 18 ]
-              }
-            },
-            {
-              "opt_nv@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_nv",
-                "$opt_text_off": " Visión Nocturna: §cOFF",
-                "$opt_text_on": " Visión Nocturna: §aON"
-              }
-            },
-            {
-              "opt_cross_rgb@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_cross_rgb",
-                "$toggle_default_state": true,
-                "$opt_text_off": " Puntero RGB: §cOFF",
-                "$opt_text_on": " Puntero RGB: §aON"
-              }
-            },
-            {
-              "opt_cross_hide@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_cross_hide",
-                "$opt_text_off": " Ocultar Cruz: §cNO",
-                "$opt_text_on": " Ocultar Cruz: §aSÍ"
-              }
-            },
-            {
-              "opt_cross_size@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_cross_size",
-                "$opt_text_off": " Tamaño Cruz: §fNormal (16px)",
-                "$opt_text_on": " Tamaño Cruz: §eGrande (24px)"
-              }
-            },
-            {
-              "opt_xp_rgb@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_xp_rgb",
-                "$toggle_default_state": true,
-                "$opt_text_off": " Barra XP RGB: §cOFF",
-                "$opt_text_on": " Barra XP RGB: §aON"
-              }
-            },
-            {
-              "opt_chunks@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_chunks",
-                "$opt_text_off": " Visor Chunks: §cOFF",
-                "$opt_text_on": " Visor Chunks: §aON"
-              }
-            },
-            {
-              "opt_invhud@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_invhud",
-                "$opt_text_off": " Inventory HUD: §cOFF",
-                "$opt_text_on": " Inventory HUD: §aON"
-              }
-            },
-            {
-              "opt_f3@hud.st_adv_option_toggle": {
-                "$toggle_name": "st_opt_f3",
-                "$toggle_default_state": true,
-                "$opt_text_off": " Pantalla F3: §cOFF",
-                "$opt_text_on": " Pantalla F3: §aON"
-              }
-            },
+            { "mod_title": { "type": "label", "text": "§b Configuración Avanzada", "size": [ "100%", 18 ] } },
+            { "opt_nv@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_nv", "$opt_text_off": " Visión Nocturna: §cOFF", "$opt_text_on": " Visión Nocturna: §aON" } },
+            { "opt_cross_rgb@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_cross_rgb", "$toggle_default_state": true, "$opt_text_off": " Puntero RGB: §cOFF", "$opt_text_on": " Puntero RGB: §aON" } },
+            { "opt_cross_hide@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_cross_hide", "$opt_text_off": " Ocultar Cruz: §cNO", "$opt_text_on": " Ocultar Cruz: §aSÍ" } },
+            { "opt_cross_size@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_cross_size", "$opt_text_off": " Tamaño Cruz: §fNormal (16px)", "$opt_text_on": " Tamaño Cruz: §eGrande (24px)" } },
+            { "opt_xp_rgb@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_xp_rgb", "$toggle_default_state": true, "$opt_text_off": " Barra XP RGB: §cOFF", "$opt_text_on": " Barra XP RGB: §aON" } },
+            { "opt_chunks@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_chunks", "$opt_text_off": " Visor Chunks: §cOFF", "$opt_text_on": " Visor Chunks: §aON" } },
+            { "opt_invhud@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_invhud", "$opt_text_off": " Inventory HUD: §cOFF", "$opt_text_on": " Inventory HUD: §aON" } },
+            { "opt_f3@hud.st_adv_option_toggle": { "$toggle_name": "st_opt_f3", "$toggle_default_state": true, "$opt_text_off": " Pantalla F3: §cOFF", "$opt_text_on": " Pantalla F3: §aON" } },
             { "pad_rst": { "type": "panel", "size": [ "100%", 4 ] } },
-            {
-              "btn_reset_all@st_common.st_action_button": {
-                "size": [ "100%", 20 ],
-                "$button_text": "st.settings.reset",
-                "$pressed_button_name": "button.reset_settings"
-              }
-            }
+            { "btn_reset_all@st_common.st_action_button": { "size": [ "100%", 20 ], "$button_text": "st.settings.reset", "$pressed_button_name": "button.reset_settings" } }
           ]
         }
       }
     ]
   },
 
-  "experience_bar_nub": {
-    "color": "@hud.st_rgb_color_anim"
-  },
-
-  "experience_progress_bar": {
-    "color": "@hud.st_rgb_color_anim"
-  },
+  "experience_bar_nub": { "color": "@hud.st_rgb_color_anim" },
+  "experience_progress_bar": { "color": "@hud.st_rgb_color_anim" },
 
   "root_panel": {
     "modifications": [
@@ -322,40 +284,12 @@
         "array_name": "controls",
         "operation": "insert_back",
         "value": [
-          {
-            "st_f3_overlay@hud.st_f3_debug_panel": {
-              "anchor_from": "top_left",
-              "anchor_to": "top_left",
-              "offset": [ 6, 36 ]
-            }
-          },
-          {
-            "menu_toggle_ctrl@hud.st_menu_toggle": {
-              "anchor_from": "top_left",
-              "anchor_to": "top_left",
-              "offset": [ 6, 62 ]
-            }
-          },
-          {
-            "f1_toggle_ctrl@hud.st_f1_toggle": {
-              "anchor_from": "top_right",
-              "anchor_to": "top_right",
-              "offset": [ -6, 6 ]
-            }
-          },
-          {
-            "st_durability_overlay@hud.st_durability_hud": {
-              "anchor_from": "bottom_right",
-              "anchor_to": "bottom_right",
-              "offset": [ -8, -32 ]
-            }
-          },
-          {
-            "st_modules_modal@hud.st_modules_floating_menu": {
-              "anchor_from": "center",
-              "anchor_to": "center"
-            }
-          }
+          { "st_f3_overlay@hud.st_f3_debug_panel": { "anchor_from": "top_left", "anchor_to": "top_left", "offset": [ 6, 36 ] } },
+          { "menu_toggle_ctrl@hud.st_menu_toggle": { "anchor_from": "top_left", "anchor_to": "top_left", "offset": [ 6, 62 ] } },
+          { "f1_toggle_ctrl@hud.st_f1_toggle": { "anchor_from": "top_right", "anchor_to": "top_right", "offset": [ -6, 6 ] } },
+          { "st_durability_overlay@hud.st_durability_hud": { "anchor_from": "bottom_right", "anchor_to": "bottom_right", "offset": [ -8, -32 ] } },
+          { "st_inv_hud_widget@hud.st_inv_preview_box": { "anchor_from": "bottom_left", "anchor_to": "bottom_left", "offset": [ 6, -30 ] } },
+          { "st_modules_modal@hud.st_modules_floating_menu": { "anchor_from": "center", "anchor_to": "center" } }
         ]
       }
     ]
