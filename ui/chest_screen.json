@@ -77,7 +77,7 @@
           "$button_text": "",
           "$pressed_button_name": "button.container_auto_place"
         }
-      }
+      },
       {
         "sp_1": {
           "type": "panel",
