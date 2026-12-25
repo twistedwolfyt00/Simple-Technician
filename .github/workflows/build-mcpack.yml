@@ -1,0 +1,40 @@
+name: Validar y Empaquetar Simple Technician
+
+on:
+  push:
+    branches: [ main ]
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Descargar código del repositorio
+        uses: actions/checkout@v4
+
+      - name: Validar sintaxis de todos los archivos JSON
+        run: |
+          python3 -c '
+          import glob, json, sys
+          errores = 0
+          for f in glob.glob("**/*.json", recursive=True):
+              try:
+                  with open(f, "r", encoding="utf-8") as fp:
+                      json.load(fp)
+                  print(f"OK: {f}")
+              except Exception as e:
+                  print(f"ERROR en {f}: {e}")
+                  errores += 1
+          if errores > 0:
+              sys.exit(1)
+          '
+
+      - name: Empaquetar Simple Technician.mcpack
+        run: |
+          zip -r "Simple Technician.mcpack" manifest.json pack_icon.png texts/ textures/ ui/ fogs/ models/ render_controllers/ -x "*.DS_Store"
+
+      - name: Subir archivo .mcpack listo para descargar
+        uses: actions/upload-artifact@v4
+        with:
+          name: Simple-Technician-mcpack
+          path: Simple Technician.mcpack
