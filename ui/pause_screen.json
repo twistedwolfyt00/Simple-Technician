@@ -1,0 +1,23 @@
+{
+  "namespace": "pause",
+
+  "st_pc_modules_button@st_common.st_action_button": {
+    "size": ["100%", 28],
+    "$button_text": "st.module.menu",
+    "$pressed_button_name": "button.st_open_modules",
+    "visible": "(not $touch)"
+  },
+
+  "pause_screen_main_panel_content": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_back",
+        "value": [
+          { "st_pad": { "type": "panel", "size": ["100%", 4], "visible": "(not $touch)" } },
+          { "st_modules_pc@pause.st_pc_modules_button": {} }
+        ]
+      }
+    ]
+  }
+}

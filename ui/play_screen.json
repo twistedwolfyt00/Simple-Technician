@@ -1,0 +1,41 @@
+{
+  "namespace": "play",
+
+  "st_import_world_button@st_common.st_action_button": {
+    "size":,
+    "$button_text": " Importar Mundo",
+    "$pressed_button_name": "button.import_world",
+    "bindings": [
+      {
+        "binding_name": "#import_world_button_visible",
+        "binding_name_override": "#visible"
+      }
+    ]
+  },
+
+  "worlds_stack_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "st_import_bar": {
+              "type": "panel",
+              "size": ["100%", 30],
+              "controls": [
+                {
+                  "import_btn@play.st_import_world_button": {
+                    "anchor_from": "right_middle",
+                    "anchor_to": "right_middle",
+                    "offset": [-4, 0]
+                  }
+                }
+              ]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

@@ -1,0 +1,19 @@
+{
+  "namespace": "crafting",
+
+  "crafting_table_panel": {
+    "modifications": [
+      {
+        "array_name": "controls",
+        "operation": "insert_front",
+        "value": [
+          {
+            "st_dark_crafting_bg@st_common.dark_dialog_background": {
+              "size": ["100%", "100%"]
+            }
+          }
+        ]
+      }
+    ]
+  }
+}

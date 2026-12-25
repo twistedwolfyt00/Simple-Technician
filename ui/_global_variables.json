@@ -1,0 +1,29 @@
+{
+  "$st_dark_mode_enabled": true,
+  "$st_durability_enabled": true,
+  "$st_slot_counter_enabled": true,
+  "$st_rgb_hitboxes_enabled": false,
+  "$st_xp_rgb_default": true,
+  "$st_crosshair_rgb_default": true,
+  "$st_f3_default": true,
+
+  "$st_bg_color": [0.08, 0.09, 0.11],
+  "$st_panel_color": [0.12, 0.13, 0.16],
+  "$st_border_color": [0.24, 0.27, 0.33],
+  "$st_accent_color": [0.20, 0.65, 0.95],
+  "$st_text_primary": [0.95, 0.96, 0.98],
+  "$st_text_secondary": [0.68, 0.72, 0.78],
+
+  "$dark_button_default": "textures/ui/dark_containers/NormalButtonStroke",
+  "$dark_button_hover": "textures/ui/dark_containers/NormalButtonThinStroke",
+  "$dark_panel_bg": "textures/ui/dark_containers/background_panel",
+  "$dark_scroll_box": "textures/ui/dark_containers/ScrollBox",
+  "$dark_scroll_handle": "textures/ui/dark_containers/ScrollHandle",
+
+  "$title_text_color": [0.95, 0.96, 0.98],
+  "$body_text_color": [0.85, 0.88, 0.92],
+  "$dark_button_default_text_color": [0.95, 0.96, 0.98],
+  "$dark_button_hover_text_color": [0.35, 0.80, 1.0],
+  "$light_button_default_text_color": [0.95, 0.96, 0.98],
+  "$light_button_hover_text_color": [0.35, 0.80, 1.0]
+}
