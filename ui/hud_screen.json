@@ -169,6 +169,7 @@
       }
     ]
   },
+
   "st_advanced_options_list": {
     "type": "stack_panel",
     "orientation": "vertical",
@@ -237,6 +238,7 @@
       }
     ]
   },
+
   "st_rgb_cycle": {
     "anim_type": "color",
     "duration": 3.0,
@@ -291,15 +293,39 @@
     "next": "@hud.st_rgb_cycle"
   },
 
-    "st_custom_crosshair": {
+  "st_crosshair_base": {
     "type": "image",
+    "anchor_from": "center",
+    "anchor_to": "center",
     "texture": "textures/ui/crosshair/cross",
     "size": [
       "16px",
       "16px"
-    ],
-    "anchor_from": "center",
-    "anchor_to": "center",
+    ]
+  },
+
+  "st_crosshair_small@hud.st_crosshair_base": {
+    "size": [
+      "12px",
+      "12px"
+    ]
+  },
+
+  "st_crosshair_medium@hud.st_crosshair_base": {
+    "size": [
+      "16px",
+      "16px"
+    ]
+  },
+
+  "st_crosshair_large@hud.st_crosshair_base": {
+    "size": [
+      "24px",
+      "24px"
+    ]
+  },
+
+  "st_custom_crosshair@hud.st_crosshair_medium": {
     "color": "@hud.st_rgb_cycle",
     "bindings": [
       {
@@ -310,8 +336,6 @@
       }
     ]
   },
-
-
   "st_crosshair_customizer_bar@st_common.dark_dialog_background": {
     "size": [
       "148px",
@@ -355,13 +379,13 @@
               }
             },
             {
-              "btn_cross_done@st_common.st_action_button": {
+              "btn_cross_done@hud.st_adv_toggle": {
                 "size": [
                   "44px",
                   "20px"
                 ],
-                "$button_text": "§aListo",
-                "$pressed_button_name": "button.menu_ok"
+                "$toggle_view_binding_name": "st_crosshair_size_toggle",
+                "$button_text": "§aListo"
               }
             }
           ]
@@ -582,6 +606,7 @@
       }
     ]
   },
+
   "st_boss_bar_empty": {
     "type": "image",
     "size": [
