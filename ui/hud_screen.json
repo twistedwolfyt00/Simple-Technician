@@ -291,9 +291,9 @@
     "next": "@hud.st_rgb_cycle"
   },
 
-  "st_custom_crosshair": {
+    "st_custom_crosshair": {
     "type": "image",
-    "texture": "textures/ui/crosshairs/cross_1",
+    "texture": "textures/ui/crosshair/cross",
     "size": [
       "16px",
       "16px"
@@ -310,6 +310,7 @@
       }
     ]
   },
+
 
   "st_crosshair_customizer_bar@st_common.dark_dialog_background": {
     "size": [
