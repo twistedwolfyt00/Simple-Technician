@@ -551,107 +551,30 @@
     ]
   },
 
-  "st_night_vision_overlay": {
-    "type": "image",
-    "texture": "textures/ui/dark_containers/Black",
-    "size": [
-      "100%",
-      "100%"
-    ],
-    "color": [
-      0.85,
-      0.95,
-      1.0
-    ],
-    "alpha": 0.08,
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "st_nv_mode_toggle",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible"
-      }
-    ]
+  "experience_bar_renderer": {
+    "color": "@hud.st_rgb_cycle"
   },
 
-  "st_f3_overlay@st_common.dark_dialog_background": {
+  "st_boss_bar_holder": {
+    "type": "panel",
     "size": [
-      "150px",
-      "64px"
+      "182px",
+      "14px"
     ],
-    "anchor_from": "top_right",
-    "anchor_to": "top_right",
+    "anchor_from": "top_middle",
+    "anchor_to": "top_middle",
     "offset": [
-      "-4px",
-      "4px"
-    ],
-    "bindings": [
-      {
-        "binding_type": "view",
-        "source_control_name": "st_f3_toggle",
-        "source_property_name": "#toggle_state",
-        "target_property_name": "#visible"
-      }
+      "0px",
+      "12px"
     ],
     "controls": [
       {
-        "f3_text": {
-          "type": "label",
-          "text": "Simple Technician 1.26.71.1\nFPS: #fps | Pos: #player_position\nBioma: #biome_name",
-          "color": "$st_text_primary",
-          "font_scale_factor": 0.80,
-          "anchor_from": "center",
-          "anchor_to": "center"
+        "st_boss_empty@hud.st_boss_bar_empty": {}
+      },
+      {
+        "st_boss_filled@hud.st_boss_bar_filled": {
+          "layer": 2
         }
-      }
-    ]
-  },
-
-  "st_boss_bar_empty": {
-    "type": "image",
-    "size": [
-      "182px",
-      "14px"
-    ],
-    "texture": "textures/ui/boss_bars/ender_dragon_empty_progress_bar",
-    "bindings": [
-      {
-        "binding_name": "#boss_name",
-        "binding_type": "collection",
-        "binding_collection_name": "boss_bars"
-      },
-      {
-        "binding_type": "view",
-        "source_property_name": "('textures/ui/boss_bars/' + ((#boss_name - 'Wither') = #boss_name ? ((#boss_name - 'Raid') = #boss_name ? 'ender_dragon_empty_progress_bar' : 'raid_empty_progress_bar') : 'wither_empty_progress_bar'))",
-        "target_property_name": "#texture"
-      }
-    ]
-  },
-
-  "st_boss_bar_filled": {
-    "type": "image",
-    "size": [
-      "182px",
-      "14px"
-    ],
-    "clip_direction": "left",
-    "texture": "textures/ui/boss_bars/ender_dragon_filled_progress_bar",
-    "bindings": [
-      {
-        "binding_name": "#boss_name",
-        "binding_type": "collection",
-        "binding_collection_name": "boss_bars"
-      },
-      {
-        "binding_name": "#progress_percentage",
-        "binding_type": "collection",
-        "binding_collection_name": "boss_bars",
-        "binding_name_override": "#clip_ratio"
-      },
-      {
-        "binding_type": "view",
-        "source_property_name": "('textures/ui/boss_bars/' + ((#boss_name - 'Wither') = #boss_name ? ((#boss_name - 'Raid') = #boss_name ? 'ender_dragon_filled_progress_bar' : 'raid_filled_progress_bar') : 'wither_filled_progress_bar'))",
-        "target_property_name": "#texture"
       }
     ]
   },
@@ -664,6 +587,9 @@
         "value": [
           {
             "st_nv_layer@hud.st_night_vision_overlay": {}
+          },
+          {
+            "st_boss_custom_hud@hud.st_boss_bar_holder": {}
           },
           {
             "st_top_controls@hud.st_top_hud_bar": {}
